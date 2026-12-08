@@ -4,9 +4,7 @@
 
 Any help with translating this Windhawk mod is greatly appreciated! Since localization is a very time-consuming process and I’m currently at capacity with development, I won't be able to add further languages on my own. I'm relying on the community to help expand our reach. 
 
-```
 Contributors will be credited and mentioned within the mod.
-```
 
 ### How to Submit Changes / New Language support
 If you find a mistake or want to bring the mod to your native language, use the **Translation Helper**. You don't need to fork the repository, edit files, or open a pull request yourself. You only need a free GitHub account.
